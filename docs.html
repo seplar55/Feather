@@ -14,7 +14,9 @@
   <h1>Docs</h1>
   <p class="lead">Getting started, and where to find the settings of each part of Feather.</p>
   <h3>Boot from the USB stick</h3>
-  <p>Restart your PC and open the boot menu, usually with <kbd>F12</kbd>, <kbd>F10</kbd>, <kbd>F9</kbd> or <kbd>Esc</kbd> depending on the manufacturer. Pick the USB stick. If it doesn’t appear, check your firmware settings and try turning Secure Boot off.</p>
+  <p>Restart your PC and open the boot menu, usually with <kbd>F12</kbd>, <kbd>F10</kbd>, <kbd>F9</kbd> or <kbd>Esc</kbd> depending on the manufacturer. Pick the USB stick. If it doesn’t appear, check your firmware settings and turn Secure Boot off, because the Limine bootloader is not signed for it.</p>
+  <h3>The live system</h3>
+  <p>Feather currently runs as a live system from the USB stick, so nothing is written to your disk. The default user is <code>user</code> with the password <code>live</code>. Changes you make are lost when you shut down.</p>
   <h3>Install software</h3>
   <p>Feather is based on Debian Trixie, so you use <code>apt</code>:</p>
   <pre class="block">sudo apt update
@@ -27,8 +29,8 @@ sudo apt install package-name</pre>
     <div><strong>Starship</strong><p>Edit <code>~/.config/starship.toml</code>.</p></div>
   </div>
   <h3>Kernel and bootloader</h3>
-  <p>Feather uses the Liquorix/Zen kernel and the Limine bootloader. Edit Limine’s configuration file to change the boot menu.</p>
-  <!-- Add: default username/password, Wi-Fi setup, installing to disk, FAQ. -->
+  <p>Feather uses the standard Debian kernel and the Limine bootloader. The boot menu has two entries: the normal one, and a debug one without the splash screen that shows boot messages. Limine’s configuration is the file <code>boot/limine/limine.conf</code> on the ISO.</p>
+  <!-- Add: Wi-Fi setup, installing to disk, FAQ. -->
 </main>
 <footer><div class="wrap">Feather Linux is an independent project based on Debian. It is not affiliated with or endorsed by the Debian Project. · <a href="https://github.com/seplar55/Feather">GitHub</a> · <a href="about.html">Contact</a></div></footer>
 </body>

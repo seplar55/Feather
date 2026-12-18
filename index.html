@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feather Linux</title>
-<meta name="description" content="A light Linux distribution based on Debian Trixie with IceWM, a Liquorix/Zen kernel, Limine, Kitty, Zsh and Starship.">
+<meta name="description" content="A light Linux distribution based on Debian Trixie with IceWM, the Debian kernel, Limine, Kitty, Zsh and Starship.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪶</text></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -21,8 +21,8 @@
     <div class="win">
       <div class="title"><span>kitty</span><span aria-hidden="true">_ □ ×</span></div>
 <pre><b>~</b> via zsh
-<i>❯</i> cat /etc/debian_codename
-trixie
+<i>❯</i> grep PRETTY /etc/os-release
+PRETTY_NAME="Feather Linux (Trixie)"
 
 <b>~</b>
 <i>❯</i> echo "light as a feather"
@@ -38,10 +38,11 @@ light as a feather
     <dl>
       <div><dt>Debian Trixie</dt><dd>A stable base with the Debian package archive and the familiar <code>apt</code>.</dd></div>
       <div><dt>IceWM</dt><dd>A compact stacking window manager with a taskbar, menu and workspaces.</dd></div>
-      <div><dt>Liquorix / Zen kernel</dt><dd>Tuned for desktop responsiveness, including games and audio.</dd></div>
+      <div><dt>Debian kernel</dt><dd>The standard Debian Linux kernel. A Liquorix/Zen kernel is planned.</dd></div>
       <div><dt>Limine</dt><dd>A modern, small bootloader with a simple text configuration.</dd></div>
       <div><dt>Kitty</dt><dd>A GPU-accelerated terminal with tabs and split windows.</dd></div>
       <div><dt>Zsh and Starship</dt><dd>A capable shell with a clear, informative prompt.</dd></div>
+      <div><dt>Included apps</dt><dd>Firefox ESR, PCManFM, Flameshot, Rofi, feh, btop, Neovim and fastfetch, with PipeWire for sound and NetworkManager for networking.</dd></div>
     </dl>
   </section>
   <section><h2>Ready to try it?</h2><p class="lead">Grab the ISO, write it to a USB stick and boot.</p><a class="btn main" href="download.html">Go to downloads</a><a class="btn" href="docs.html">Read the docs</a></section>
