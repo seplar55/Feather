@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs · Feather Linux</title>
+<meta name="description" content="Getting started with Feather Linux and where its configuration lives.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪶</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="wrap" aria-label="Main"><a class="brand" href="index.html">🪶 Feather Linux</a><div><a href="download.html">Download</a><a href="docs.html" aria-current="page">Docs</a><a href="screenshots.html">Screenshots</a><a href="changelog.html">Changelog</a><a href="about.html">About</a></div></nav>
+<main class="wrap page">
+  <h1>Docs</h1>
+  <p class="lead">Getting started, and where to find the settings of each part of Feather.</p>
+  <h3>Boot from the USB stick</h3>
+  <p>Restart your PC and open the boot menu, usually with <kbd>F12</kbd>, <kbd>F10</kbd>, <kbd>F9</kbd> or <kbd>Esc</kbd> depending on the manufacturer. Pick the USB stick. If it doesn’t appear, check your firmware settings and try turning Secure Boot off.</p>
+  <h3>Install software</h3>
+  <p>Feather is based on Debian Trixie, so you use <code>apt</code>:</p>
+  <pre class="block">sudo apt update
+sudo apt install package-name</pre>
+  <h3>Configuration files</h3>
+  <div class="grid" style="margin-top:1rem">
+    <div><strong>IceWM</strong><p>Settings, menu and keys are in <code>~/.icewm/</code>.</p></div>
+    <div><strong>Kitty</strong><p>Edit <code>~/.config/kitty/kitty.conf</code>.</p></div>
+    <div><strong>Zsh</strong><p>Edit <code>~/.zshrc</code>.</p></div>
+    <div><strong>Starship</strong><p>Edit <code>~/.config/starship.toml</code>.</p></div>
+  </div>
+  <h3>Kernel and bootloader</h3>
+  <p>Feather uses the Liquorix/Zen kernel and the Limine bootloader. Edit Limine’s configuration file to change the boot menu.</p>
+  <!-- Add: default username/password, Wi-Fi setup, installing to disk, FAQ. -->
+</main>
+<footer><div class="wrap">Feather Linux is an independent project based on Debian. It is not affiliated with or endorsed by the Debian Project. · <a href="https://github.com/seplar55/Feather">GitHub</a> · <a href="about.html">Contact</a></div></footer>
+</body>
+</html>
